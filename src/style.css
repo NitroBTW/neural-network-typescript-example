@@ -58,6 +58,24 @@ canvas {
   height: auto;
 }
 
+button {
+  background-color: var(--secondary-background-color);
+  color: var(--accent-color);
+  border: 1px solid var(--accent-color);
+  border-radius: 5%;
+  transition: all ease 0.1s;
+}
+
+button:hover {
+  transition: all ease 0.1s;
+  background: var(--tertiary-background-color);
+}
+
+button:active {
+  transition: all ease 0.1s;
+  background: var(--washed-text-color);
+}
+
 .speed {
   display: flex;
   flex-direction: row;
@@ -67,32 +85,4 @@ canvas {
 span {
   gap: 0;
   padding: 0;
-}
-
-h1 {
-  color: var(--title-color);
-  text-decoration: underline;
-  font-size: xx-large;
-  font-weight: bolder;
-  margin: 1%;
-}
-
-p {
-  margin: 0%;
-  font-size: large;
-}
-
-a {
-    color: var(--title-color);
-    text-decoration: underline;
-    transition: color 0.2s ease;
-}
-
-a:visited {
-    color: var(--washed-text-color);
-}
-
-a:hover,
-a:focus {
-    color: var(--highlight-color);
 }
